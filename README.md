@@ -1,5 +1,5 @@
 <h1 align="center">Hello, I'm Mohammad Shoheb 👋</h1>
-<h3 align="center">Aspiring Data Analyst | Turning raw data into decisions 📊</h3>
+<h3 align="center">Data Analyst | Turning raw data into decisions 📊</h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/mohammed-shoheb" target="_blank">
@@ -13,40 +13,21 @@
   </a>
 </p>
 
-<!-- Microsoft Learn Badges with Short Names -->
-<div align="center">
-  <table>
-    <tr>
-      <td align="center">
-        <img src="image_99259b.png" width="100" alt="SQL Programmability" /><br>
-        <b>🏅 SQL Programmability</b>
-      </td>
-      <td align="center">
-        <img src="image_99259b.png" width="100" alt="SQL Database Objects" /><br>
-        <b>🏅 SQL Database Objects</b>
-      </td>
-    </tr>
-  </table>
-</div>
-
 <br>
 
 ## 🧭 About Me
 
-- 🎯 Aspiring **Data Analyst** sharpening my skills in **Advanced Excel, SQL, Power BI, Python** and **Data Visualization**
-- 📊 I enjoy turning messy datasets into dashboards and insights that actually help decisions get made
-- 🗄️ Strongest in **SQL** and **Advanced Excel** for data extraction, analysis & reporting; also comfortable with **Python (Pandas, NumPy, Matplotlib, Seaborn)** for analysis and visualization
-- 🧠 Currently exploring **Machine Learning, Deep Learning & Generative AI**
-- 📌 6+ hands-on analytics projects covering **churn analysis, EDA, pricing, SQL systems, and BI dashboards**
-- 🗂️ Analyzed 50,000+ records across multiple datasets, applying data cleaning, EDA, and visualization techniques.
-- 💬 Open to **Data Analyst / Junior Analyst** roles — always happy to connect and talk data!
+- 🎯 **Data Analyst** focused on **SQL, Advanced Excel, Power BI, and Python** to turn messy datasets into clear business decisions
+- 🗄️ Strongest in **SQL (MySQL)** and **Advanced Excel** for data extraction, cleaning, modeling, and reporting; comfortable with **Python (Pandas, NumPy, Matplotlib, Seaborn)** for exploratory analysis
+- 🤖 Integrating **Generative AI & LLM workflows** to speed up data analysis, querying, and insight generation
+- 💬 Open to **Data Analyst / AI Data Analyst** roles — always happy to connect and talk data!
 
 <br>
 
 ## 🛠️ Skills
 
 **📈 Advanced Excel**
-`Pivot Tables` `VLOOKUP / XLOOKUP` `Conditional Formatting` `What-If Analysis` `Dashboards` `Macros (Basics)`
+`Pivot Tables` `VLOOKUP / XLOOKUP` `Power Query` `Conditional Formatting` `What-If Analysis` `Dashboards` `Macros (Basics)`
 
 **🗄️ SQL**
 `Joins` `Subqueries` `Window Functions` `CTEs` `Stored Procedures` `Query Optimization`
@@ -55,19 +36,16 @@
 `DAX` `Power Query (ETL)` `Data Modeling` `Interactive Dashboards` `Row-Level Security`
 
 **🐍 Python**
-`Pandas` `NumPy` `Matplotlib` `Seaborn` `Data Cleaning` `EDA (Exploratory Data Analysis)` `Statistics`
+`Pandas` `NumPy` `Matplotlib` `Seaborn` `Data Cleaning` `EDA`
 
-**📉 Core Analytics**
-`Descriptive Statistics` `Hypothesis Testing` `Data Visualization` `Storytelling with Data` `Data Cleaning` `Data Preprocessing` `EDA (Exploratory Data Analysis)`
-
-**📐 Statistics**
-`Descriptive Statistics` `Statistical Analysis` `Hypothesis Testing`
+**📐 Statistics & Core Analytics**
+`Descriptive Statistics` `Hypothesis Testing` `Data Preprocessing` `Data Visualization` `Storytelling with Data`
 
 **🧰 Analytics Tools**
 `Jupyter Notebook` `Google Colab` `VS Code` `Git` `GitHub`
 
 **🤖 AI Tools**
-`Large Language Models (LLMs)` `LangChain` `NLP` `Gemini` `Claude` `ChatGPT`
+`ChatGPT` `Claude` `Gemini` `Large Language Models (LLMs)` `Prompt Engineering`
 
 <br>
 
@@ -82,7 +60,6 @@
   <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
   <img src="https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoft-excel&logoColor=white" />
   <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=power-bi&logoColor=black" />
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" />
   <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
 </p>
 
@@ -105,10 +82,10 @@
 
 ## 🎓 Certificates
 
-- <img src="https://img.shields.io/badge/IBM-052FAD?style=flat-square&logo=ibm&logoColor=white" /> <img src="https://img.shields.io/badge/Coursera-0056D2?style=flat-square&logo=coursera&logoColor=white" /> **Databases and SQL for Data Science with Python** | Nov 2024
-- <img src="https://img.shields.io/badge/IBM-052FAD?style=flat-square&logo=ibm&logoColor=white" /> <img src="https://img.shields.io/badge/Coursera-0056D2?style=flat-square&logo=coursera&logoColor=white" /> **Introduction to Data Analytics** | Oct 2024
-- <img src="https://img.shields.io/badge/Google-4285F4?style=flat-square&logo=google&logoColor=white" /> <img src="https://img.shields.io/badge/Coursera-0056D2?style=flat-square&logo=coursera&logoColor=white" /> **Get Started with Python** | Dec 2024
+- <img src="https://img.shields.io/badge/Medha%20EduTech-1E3A8A?style=flat-square&logoColor=white" /> **Data Science & Gen AI** | Sep 2026 *(ID: 2511DS09/36)*
+- <img src="https://img.shields.io/badge/Medha%20EduTech-1E3A8A?style=flat-square&logoColor=white" /> **Data Analytics** | Jun 2026 *(ID: 2511DS09/36)*
 - <img src="https://img.shields.io/badge/Microsoft-00A4EF?style=flat-square&logo=microsoft&logoColor=white" /> <img src="https://img.shields.io/badge/Coursera-0056D2?style=flat-square&logo=coursera&logoColor=white" /> **Data Analysis and Visualization with Power BI** | Feb 2025
+- <img src="https://img.shields.io/badge/IBM-052FAD?style=flat-square&logo=ibm&logoColor=white" /> <img src="https://img.shields.io/badge/Coursera-0056D2?style=flat-square&logo=coursera&logoColor=white" /> **Databases and SQL for Data Science with Python** | Nov 2024
 
 <br>
 
@@ -132,4 +109,4 @@
   </a>
 </p>
 
-<p align="center"><i>Aspiring Data Analyst | Python · SQL · Pandas · NumPy · Advanced Excel · Power BI · Data Visualization | Currently learning ML, Deep Learning & Gen AI</i></p>
+<p align="center"><i>Data Analyst | SQL · Advanced Excel · Power BI · Python · GenAI Workflows</i></p>
